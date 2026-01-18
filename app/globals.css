@@ -3,6 +3,10 @@
 :root {
   --background: #eee;
   --foreground: #171717;
+  --primary: #f14635;
+  --secondary: #0089d0;
+  --border: #dcdcdc;
+
 }
 
 @theme inline {
@@ -11,8 +15,11 @@
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 
-  --color-primary: var(#f14635);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-border: var(--border)
 }
+
 
 @media (prefers-color-scheme: dark) {
   :root {
